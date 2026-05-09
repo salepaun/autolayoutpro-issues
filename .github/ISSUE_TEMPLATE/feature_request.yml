@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest a new feature or an improvement to an existing one.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the use case. What are you trying to build, and where does AutoLayout PRO fall short today?
+      placeholder: I'm building a vertical scrolling list of cards, and I need ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Sketch the API or behavior you'd like.
+      placeholder: A new method `.Foo()` on AutoUI that does ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What workarounds have you tried? Why do they fall short?
+      placeholder: I tried ScrollView + manual layout, but ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+    validations:
+      required: false
